@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Profiterol kâsesi: kahve sos, krem toplar, yeşil fıstık -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1B1714" android:pathData="M28,58 L80,58 Q78,80 54,82 Q30,80 28,58 Z"/>
+    <path android:fillColor="#F5E6CF" android:pathData="M38,58 a9,9 0 1,1 18,0 Z"/>
+    <path android:fillColor="#F5E6CF" android:pathData="M52,58 a9,9 0 1,1 18,0 Z"/>
+    <path android:fillColor="#F5E6CF" android:pathData="M45,50 a9,9 0 1,1 18,0 Q54,54 45,50 Z"/>
+    <path android:fillColor="#5A3524" android:pathData="M36,46 Q54,34 72,46 Q72,52 66,50 Q64,56 60,50 Q54,54 50,49 Q46,55 43,50 Q38,54 36,46 Z"/>
+    <path android:fillColor="#86B043" android:pathData="M50,40 a3,2 0 1,1 6,0 a3,2 0 1,1 -6,0 Z M58,42 a2.5,1.8 0 1,1 5,0 a2.5,1.8 0 1,1 -5,0 Z"/>
+    <path android:fillColor="#86B043" android:pathData="M26,58 L82,58 L82,61 L26,61 Z"/>
+</vector>

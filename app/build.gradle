@@ -1,0 +1,41 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.basiskele.masasiparis'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.basiskele.masasiparis"
+        minSdk 26
+        targetSdk 34
+        versionCode 2
+        versionName "1.1"
+    }
+
+    // Sabit imza: sonraki güncellemeler eski sürümün üzerine (veriler silinmeden) kurulur.
+    signingConfigs {
+        masa {
+            storeFile file('masa-siparis.keystore')
+            storePassword 'masa1944'
+            keyAlias 'masasiparis'
+            keyPassword 'masa1944'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.masa
+        }
+        debug {
+            signingConfig signingConfigs.masa
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
